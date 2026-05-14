@@ -28,7 +28,7 @@ function draw() {
     }
   }
 
-  let imgScale = 0.7;
+  let imgScale = 0.1;
 
   let imgW = exitImg.width * imgScale;
   let imgH = exitImg.height * imgScale;
