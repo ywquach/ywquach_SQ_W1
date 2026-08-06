@@ -1,10 +1,19 @@
-Exit 8 image 
+# Week 1: Exit 8 Image
 
-Setup and Interaction Instructions
-open file 
+This is a recreation of promotional artwork inspired by *Exit 8*.
 
-Assets
-exit 8 poster [1]
+## Setup and Interaction Instructions
 
-References
-[1] newsweek, exit 8. 2025. game https://www.newsweek.com/entertainment/movies/exit-8-director-genki-kawamura-on-bringing-the-hit-video-game-to-cinemas-11803072
+To run the sketch locally, open `index.html` in Google Chrome. No additional setup is required.
+
+To play via GitHub Pages, visit the link provided on the submission page.
+
+## Assets
+
+| File                             | Source                    |
+| -------------------------------- | ------------------------- |
+| `assets/images/exit8_poster.jpg` | Newsweek (see references) |
+
+## References
+
+[1] Newsweek. 2025. *Exit 8*. [https://www.newsweek.com/entertainment/movies/exit-8-director-genki-kawamura-on-bringing-the-hit-video-game-to-cinemas-11803072](https://www.newsweek.com/entertainment/movies/exit-8-director-genki-kawamura-on-bringing-the-hit-video-game-to-cinemas-11803072)
